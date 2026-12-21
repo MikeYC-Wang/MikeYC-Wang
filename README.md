@@ -56,13 +56,10 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-title-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-title-light.svg" alt="港の軌跡 — Contribution Snake">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-snake-light.svg" alt="Mike Wang GitHub Contribution Snake">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-harbor-dark-mobile.svg">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-harbor-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-harbor-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-harbor-light.svg" alt="港の軌跡 — Minato Contribution Snake">
 </picture>
 
 <a href="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-auto-animated.svg">
