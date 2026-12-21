@@ -20,16 +20,6 @@
 
 <br>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/MikeYC-Wang/CompileBless@main/compile_bless.svg?v=2" alt="CompileBless" width="420">
-
-  <br>
-
-  <a href="https://github.com/MikeYC-Wang/CompileBless/issues/new?title=CompileBless%3A%20%E5%8A%9F%E5%BE%B7%20%2B1&body=%E6%84%9F%E8%AC%9D%E9%96%8B%E6%BA%90%EF%BC%8C%E9%A1%98%E6%88%91%20build%20%E5%B8%B8%E7%B6%A0%E3%80%82">
-    <img src="https://img.shields.io/badge/☛ 點香積功德 ☚-C1272D?style=for-the-badge&logoColor=white" alt="點我點香積功德">
-  </a>
-</div>
-
 ## 🔗 Links
 - 🌐 [My Website](https://mikeyc-wang.github.io/MyPortfolio/)
 - 🐶 [My Ecommerce](https://perpetsstore.co/)
@@ -79,12 +69,13 @@
 <br/>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" height="130" />
-  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" height="130" />
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" height="130" />
-  <img src="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" height="130" />
-  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" height="130" />
-  <img src="https://raw.githubusercontent.com/MikeYC-Wang/MikeYC-Wang/main/Mike-removebg-preview.png" height="150" />
+  <img src="https://cdn.jsdelivr.net/gh/MikeYC-Wang/CompileBless@main/compile_bless.svg?v=2" alt="CompileBless" width="420">
+
+  <br>
+
+  <a href="https://github.com/MikeYC-Wang/CompileBless/issues/new?title=CompileBless%3A%20%E5%8A%9F%E5%BE%B7%20%2B1&body=%E6%84%9F%E8%AC%9D%E9%96%8B%E6%BA%90%EF%BC%8C%E9%A1%98%E6%88%91%20build%20%E5%B8%B8%E7%B6%A0%E3%80%82">
+    <img src="https://img.shields.io/badge/☛ 點香積功德 ☚-C1272D?style=for-the-badge&logoColor=white" alt="點我點香積功德">
+  </a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=D2B48C&height=100&section=footer" width="100%">
