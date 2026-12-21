@@ -50,21 +50,26 @@
     width="100%" alt="Mike Wang GitHub Contribution Snake" />
 </picture>
 
-<picture>
-  <source
-    media="(max-width: 640px) and (prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-dark-mobile.svg">
-  <source
-    media="(max-width: 640px)"
-    srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-light-mobile.svg">
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-dark.svg">
-  <img
-    width="100%"
-    src="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-light.svg"
-    alt="Minato Harbor — Mike Wang's GitHub Activity">
-</picture>
+<div align="center">
+<a href="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-auto-animated.svg">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-dark-mobile.svg">
+    <source media="(max-width: 640px)"
+      srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-light-mobile.svg">
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-dark.svg">
+    <img width="100%"
+      src="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-light.svg"
+      alt="Minato Harbor — Play Animation">
+  </picture>
+</a>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-light-animated.svg">▶ 朝の港 · Morning Harbor</a>
+  &nbsp; | &nbsp;
+  <a href="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-dark-animated.svg">▶ 夜の港 · Harbor Lights</a>
+</p>
+</div>
 
 <br/>
 
