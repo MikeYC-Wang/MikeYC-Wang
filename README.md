@@ -1,4 +1,4 @@
-<img width="945" height="277" alt="image" src="https://github.com/user-attachments/assets/12d1c7cc-eb20-4f22-9e36-fe26aed1e5e7" /><h1 align="center">
+<h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Hi+there+👋,+I'm+Mike" alt="Typing SVG" />
 </h1>
 
