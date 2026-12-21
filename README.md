@@ -1,4 +1,4 @@
-<h1 align="center">
+<img width="945" height="277" alt="image" src="https://github.com/user-attachments/assets/12d1c7cc-eb20-4f22-9e36-fe26aed1e5e7" /><h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Hi+there+👋,+I'm+Mike" alt="Typing SVG" />
 </h1>
 
@@ -60,10 +60,21 @@
   </a>
 </div>
 
-## 🐍 Contribution Snake
-<div align="center">
-  <img alt="wolverine contribution snake animation" src="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/wolverine-snake.svg" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-title-dark.svg" />
+  <img
+    src="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-title-light.svg"
+    width="100%" alt="港の軌跡 — Contribution Snake" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-snake-dark.svg" />
+  <img
+    src="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-snake-light.svg"
+    width="100%" alt="Mike Wang GitHub Contribution Snake" />
+</picture>
 
 ## 🏗️ My Coding City
 <div align="center">
