@@ -72,7 +72,7 @@
   <source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-snake-dark.svg" />
   <img
-    src="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-snake-light.svg"
+    src="https://raw.githubusercontent.com/MikeYC-Wang/WolverineCommit.Snake/output/dist/contribution-snake-dark.svg"
     width="100%" alt="Mike Wang GitHub Contribution Snake" />
 </picture>
 
