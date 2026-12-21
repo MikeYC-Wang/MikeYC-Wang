@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>CSS3</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#745436" flood-opacity=".15"/>
+    </filter>
+    <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+      <path stroke="#896742" stroke-linecap="round" d="M1 2h2m5 1h.3M5 8h3m4-2h1m1 5h2M1 11h.4M12 1h1"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#F5E8CD" stroke="#B08A54" stroke-width="1.2" filter="url(#shadow)"/>
+  <rect x="5" y="5" width="54" height="54" rx="9" fill="url(#grain)" fill-opacity=".045" stroke="#D3BA8E" stroke-width=".6"/>
+  <path transform="translate(13 13) scale(1.5833333)" fill="#346A91" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/>
+</svg>

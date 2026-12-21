@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>.NET</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#745436" flood-opacity=".15"/>
+    </filter>
+    <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+      <path stroke="#896742" stroke-linecap="round" d="M1 2h2m5 1h.3M5 8h3m4-2h1m1 5h2M1 11h.4M12 1h1"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#F5E8CD" stroke="#B08A54" stroke-width="1.2" filter="url(#shadow)"/>
+  <rect x="5" y="5" width="54" height="54" rx="9" fill="url(#grain)" fill-opacity=".045" stroke="#D3BA8E" stroke-width=".6"/>
+  <path transform="translate(15 15) scale(1.4166667)" fill="#5B518F" d="M24 8.77h-2.468v7.565h-1.425V8.77h-2.462V7.53H24zm-6.852 7.565h-4.821V7.53h4.63v1.24h-3.205v2.494h2.953v1.234h-2.953v2.604h3.396zm-6.708 0H8.882L4.78 9.863a2.896 2.896 0 0 1-.258-.51h-.036c.032.189.048.592.048 1.21v5.772H3.157V7.53h1.659l3.965 6.32c.167.261.275.442.323.54h.024c-.04-.233-.06-.629-.06-1.185V7.529h1.372zm-8.703-.693a.868.829 0 0 1-.869.829.868.829 0 0 1-.868-.83.868.829 0 0 1 .868-.828.868.829 0 0 1 .869.829Z"/>
+</svg>

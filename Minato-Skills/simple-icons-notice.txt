@@ -1,0 +1,18 @@
+PostgreSQL and RabbitMQ SVG paths: Simple Icons 16.41.0
+https://github.com/simple-icons/simple-icons/tree/16.41.0/icons
+n8n and Docker SVG paths: Simple Icons 13.21.0
+https://github.com/simple-icons/simple-icons/tree/13.21.0/icons
+https://creativecommons.org/publicdomain/zero/1.0/
+
+SCSS uses the Sass wordmark from Devicon 2.16.0 (see devicon-license.txt).
+https://github.com/devicons/devicon/blob/v2.16.0/icons/sass/sass-original.svg
+
+The original paths are rendered with the site's foreground color, stroke and
+padding. Brand names and marks belong to their respective owners.
+
+Minato skill badges (icons/light and icons/dark)
+C# and SQL Server paths from Simple Icons 11.15.0
+https://github.com/simple-icons/simple-icons/tree/11.15.0/icons
+All other badge paths from Simple Icons 13.21.0
+https://github.com/simple-icons/simple-icons/tree/13.21.0/icons
+https://creativecommons.org/publicdomain/zero/1.0/

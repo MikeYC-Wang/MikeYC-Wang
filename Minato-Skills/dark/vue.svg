@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Vue.js</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#081923" flood-opacity=".25"/>
+    </filter>
+    <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+      <path stroke="#E7D5B0" stroke-linecap="round" d="M1 2h2m5 1h.3M5 8h3m4-2h1m1 5h2M1 11h.4M12 1h1"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#172F3D" stroke="#A78654" stroke-width="1.2" filter="url(#shadow)"/>
+  <rect x="5" y="5" width="54" height="54" rx="9" fill="url(#grain)" fill-opacity=".035" stroke="#50616A" stroke-width=".6"/>
+  <path transform="translate(13 13) scale(1.5833333)" fill="#75BEA0" d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/>
+</svg>

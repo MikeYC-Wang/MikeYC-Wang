@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>RabbitMQ</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#745436" flood-opacity=".15"/>
+    </filter>
+    <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+      <path stroke="#896742" stroke-linecap="round" d="M1 2h2m5 1h.3M5 8h3m4-2h1m1 5h2M1 11h.4M12 1h1"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#F5E8CD" stroke="#B08A54" stroke-width="1.2" filter="url(#shadow)"/>
+  <rect x="5" y="5" width="54" height="54" rx="9" fill="url(#grain)" fill-opacity=".045" stroke="#D3BA8E" stroke-width=".6"/>
+  <path transform="translate(13 13) scale(1.5833333)" fill="#B44D1C" d="M23.035 9.601h-7.677a.956.956 0 01-.962-.962V.962a.956.956 0 00-.962-.956H10.56a.956.956 0 00-.962.956V8.64a.956.956 0 01-.962.962H5.762a.956.956 0 01-.961-.962V.962A.956.956 0 003.839 0H.959a.956.956 0 00-.956.962v22.076A.956.956 0 00.965 24h22.07a.956.956 0 00.962-.962V10.58a.956.956 0 00-.962-.98zm-3.86 8.152a1.437 1.437 0 01-1.437 1.443h-1.924a1.437 1.437 0 01-1.436-1.443v-1.917a1.437 1.437 0 011.436-1.443h1.924a1.437 1.437 0 011.437 1.443z"/>
+</svg>
