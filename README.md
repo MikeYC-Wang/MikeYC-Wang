@@ -60,14 +60,21 @@
     width="100%" alt="Mike Wang GitHub Contribution Snake" />
 </picture>
 
-## 🏗️ My Coding City
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud.svg" alt="Hardware HUD" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MikeYC-Wang/Bug-Zapper-Chill/main/profile-hud.svg" alt="Bug-Zapper-Chill HUD" width="100%" />
-</div>
+<picture>
+  <source
+    media="(max-width: 640px) and (prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-dark-mobile.svg">
+  <source
+    media="(max-width: 640px)"
+    srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-light-mobile.svg">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-dark.svg">
+  <img
+    width="100%"
+    src="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-light.svg"
+    alt="Minato Harbor — Mike Wang's GitHub Activity">
+</picture>
 
 <br/>
 
