@@ -26,35 +26,36 @@
 <img width="100%" src="./minato-assets/toolkit.svg" alt="Tools and Languages">
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/html5.svg"><img src="./Minato-Skills/light/html5.svg" width="48" height="48" alt="HTML5"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/css3.svg"><img src="./Minato-Skills/light/css3.svg" width="48" height="48" alt="CSS3"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/scss.svg"><img src="./Minato-Skills/light/scss.svg" width="48" height="48" alt="SCSS"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/javascript.svg"><img src="./Minato-Skills/light/javascript.svg" width="48" height="48" alt="JavaScript"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/typescript.svg"><img src="./Minato-Skills/light/typescript.svg" width="48" height="48" alt="TypeScript"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/vue.svg"><img src="./Minato-Skills/light/vue.svg" width="48" height="48" alt="Vue"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/vite.svg"><img src="./Minato-Skills/light/vite.svg" width="48" height="48" alt="Vite"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/bootstrap.svg"><img src="./Minato-Skills/light/bootstrap.svg" width="48" height="48" alt="Bootstrap"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/wordpress.svg"><img src="./Minato-Skills/light/wordpress.svg" width="48" height="48" alt="WordPress"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/csharp.svg"><img src="./Minato-Skills/light/csharp.svg" width="48" height="48" alt="C#"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/dotnet.svg"><img src="./Minato-Skills/light/dotnet.svg" width="48" height="48" alt=".NET"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/node.svg"><img src="./Minato-Skills/light/node.svg" width="48" height="48" alt="Node.js"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/python.svg"><img src="./Minato-Skills/light/python.svg" width="48" height="48" alt="Python"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/sqlserver.svg"><img src="./Minato-Skills/light/sqlserver.svg" width="48" height="48" alt="SQL Server"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/html5.svg"><img src="./Minato-Skills/light/html5.svg" width="60" height="60" alt="HTML5"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/css3.svg"><img src="./Minato-Skills/light/css3.svg" width="60" height="60" alt="CSS3"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/scss.svg"><img src="./Minato-Skills/light/scss.svg" width="60" height="60" alt="SCSS"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/javascript.svg"><img src="./Minato-Skills/light/javascript.svg" width="60" height="60" alt="JavaScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/typescript.svg"><img src="./Minato-Skills/light/typescript.svg" width="60" height="60" alt="TypeScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/vue.svg"><img src="./Minato-Skills/light/vue.svg" width="60" height="60" alt="Vue"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/vite.svg"><img src="./Minato-Skills/light/vite.svg" width="60" height="60" alt="Vite"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/bootstrap.svg"><img src="./Minato-Skills/light/bootstrap.svg" width="60" height="60" alt="Bootstrap"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/wordpress.svg"><img src="./Minato-Skills/light/wordpress.svg" width="60" height="60" alt="WordPress"></picture>
   <br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/postgresql.svg"><img src="./Minato-Skills/light/postgresql.svg" width="48" height="48" alt="PostgreSQL"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/redis.svg"><img src="./Minato-Skills/light/redis.svg" width="48" height="48" alt="Redis"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/rabbitmq.svg"><img src="./Minato-Skills/light/rabbitmq.svg" width="48" height="48" alt="RabbitMQ"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/docker.svg"><img src="./Minato-Skills/light/docker.svg" width="48" height="48" alt="Docker"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/k8s.svg"><img src="./Minato-Skills/light/k8s.svg" width="48" height="48" alt="Kubernetes"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/git.svg"><img src="./Minato-Skills/light/git.svg" width="48" height="48" alt="Git"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/npm.svg"><img src="./Minato-Skills/light/npm.svg" width="48" height="48" alt="npm"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/postman.svg"><img src="./Minato-Skills/light/postman.svg" width="48" height="48" alt="Postman"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/arduino.svg"><img src="./Minato-Skills/light/arduino.svg" width="48" height="48" alt="Arduino"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/n8n.svg"><img src="./Minato-Skills/light/n8n.svg" width="48" height="48" alt="n8n"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/chatgpt.svg"><img src="./Minato-Skills/light/chatgpt.svg" width="48" height="48" alt="ChatGPT"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/claude.svg"><img src="./Minato-Skills/light/claude.svg" width="48" height="48" alt="Claude"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/gemini.svg"><img src="./Minato-Skills/light/gemini.svg" width="48" height="48" alt="Gemini"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/github-copilot.svg"><img src="./Minato-Skills/light/github-copilot.svg" width="48" height="48" alt="GitHub Copilot"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/csharp.svg"><img src="./Minato-Skills/light/csharp.svg" width="60" height="60" alt="C#"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/dotnet.svg"><img src="./Minato-Skills/light/dotnet.svg" width="60" height="60" alt=".NET"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/node.svg"><img src="./Minato-Skills/light/node.svg" width="60" height="60" alt="Node.js"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/python.svg"><img src="./Minato-Skills/light/python.svg" width="60" height="60" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/sqlserver.svg"><img src="./Minato-Skills/light/sqlserver.svg" width="60" height="60" alt="SQL Server"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/postgresql.svg"><img src="./Minato-Skills/light/postgresql.svg" width="60" height="60" alt="PostgreSQL"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/redis.svg"><img src="./Minato-Skills/light/redis.svg" width="60" height="60" alt="Redis"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/rabbitmq.svg"><img src="./Minato-Skills/light/rabbitmq.svg" width="60" height="60" alt="RabbitMQ"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/docker.svg"><img src="./Minato-Skills/light/docker.svg" width="60" height="60" alt="Docker"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/k8s.svg"><img src="./Minato-Skills/light/k8s.svg" width="60" height="60" alt="Kubernetes"></picture>
+  <br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/git.svg"><img src="./Minato-Skills/light/git.svg" width="60" height="60" alt="Git"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/npm.svg"><img src="./Minato-Skills/light/npm.svg" width="60" height="60" alt="npm"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/postman.svg"><img src="./Minato-Skills/light/postman.svg" width="60" height="60" alt="Postman"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/arduino.svg"><img src="./Minato-Skills/light/arduino.svg" width="60" height="60" alt="Arduino"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/n8n.svg"><img src="./Minato-Skills/light/n8n.svg" width="60" height="60" alt="n8n"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/chatgpt.svg"><img src="./Minato-Skills/light/chatgpt.svg" width="60" height="60" alt="ChatGPT"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/claude.svg"><img src="./Minato-Skills/light/claude.svg" width="60" height="60" alt="Claude"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/gemini.svg"><img src="./Minato-Skills/light/gemini.svg" width="60" height="60" alt="Gemini"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/github-copilot.svg"><img src="./Minato-Skills/light/github-copilot.svg" width="60" height="60" alt="GitHub Copilot"></picture>
 </p>
 
 <picture>
