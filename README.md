@@ -22,8 +22,6 @@
 
 <a href="https://mikeyc-wang.github.io/MyPortfolio/"><img width="49%" src="./minato-assets/minato.png" alt="Minato • 個人網站"></a>
 <a href="https://perpetsstore.co/"><img width="49%" src="./minato-assets/perpetsstore.png" alt="PerPetsStore"></a>
-<a href="https://food-roulette-ruby.vercel.app/"><img width="49%" src="./minato-assets/food-roulette.png" alt="食來運轉 Food Roulette"></a>
-<img width="49%" src="./minato-assets/lazytrader.png" alt="LazyTrader • 開發中">
 
 <img width="100%" src="./minato-assets/toolkit.svg" alt="Tools and Languages">
 
