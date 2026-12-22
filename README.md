@@ -109,3 +109,4 @@
   <source media="(prefers-color-scheme: dark)" srcset="./minato-assets/footer-night.svg">
   <img width="100%" src="./minato-assets/footer-day.svg" alt="Thank you for stopping by. — Mike Wang, Keelung, Taiwan">
 </picture>
+
