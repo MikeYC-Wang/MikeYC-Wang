@@ -20,11 +20,15 @@
 
 <a href="https://github.com/MikeYC-Wang/MinatoDays">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)"
       srcset="https://raw.githubusercontent.com/MikeYC-Wang/MinatoDays/output/dist/calendar-night.png">
+    <source media="(prefers-reduced-motion: reduce)"
+      srcset="https://raw.githubusercontent.com/MikeYC-Wang/MinatoDays/output/dist/calendar-day.png">
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/MikeYC-Wang/MinatoDays/output/dist/calendar-night.svg">
     <img width="100%"
-      src="https://raw.githubusercontent.com/MikeYC-Wang/MinatoDays/output/dist/calendar-day.png"
-      alt="MinatoDays｜基隆港四季桌曆">
+      src="https://raw.githubusercontent.com/MikeYC-Wang/MinatoDays/output/dist/calendar-day.svg"
+      alt="MinatoDays｜基隆港四季動態桌曆">
   </picture>
 </a>
 
