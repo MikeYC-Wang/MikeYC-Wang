@@ -32,6 +32,8 @@
   </picture>
 </a>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" height="8" alt="">
+
 <p align="center">
   <img width="100%" src="./minato-assets/works.svg" alt="Selected Works"><br>
   <a href="https://mikeyc-wang.github.io/MyPortfolio/"><img width="49%" src="./minato-assets/minato.png" alt="Minato"></a>
