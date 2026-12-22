@@ -103,4 +103,9 @@
 </p>
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=D2B48C&amp;height=100&amp;section=footer" width="100%" alt="">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./minato-assets/footer-night.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./minato-assets/footer-day.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./minato-assets/footer-night.svg">
+  <img width="100%" src="./minato-assets/footer-day.svg" alt="Thank you for stopping by. — Mike Wang, Keelung, Taiwan">
+</picture>
