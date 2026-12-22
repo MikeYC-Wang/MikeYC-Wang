@@ -28,14 +28,14 @@
   </picture>
 </a>
 
-<img width="100%" src="./minato-assets/works.svg" alt="Selected Works">
-
-<a href="https://mikeyc-wang.github.io/MyPortfolio/"><img width="49%" src="./minato-assets/minato.png" alt="Minato • 個人網站"></a>
-<a href="https://perpetsstore.co/"><img width="49%" src="./minato-assets/perpetsstore.png" alt="PerPetsStore"></a>
-
-<img width="100%" src="./minato-assets/toolkit.svg" alt="Tools and Languages">
+<p align="center">
+  <img width="100%" src="./minato-assets/works.svg" alt="Selected Works"><br>
+  <a href="https://mikeyc-wang.github.io/MyPortfolio/"><img width="49%" src="./minato-assets/minato.png" alt="Minato"></a>
+  <a href="https://perpetsstore.co/"><img width="49%" src="./minato-assets/perpetsstore.png" alt="PerPetsStore"></a>
+</p>
 
 <p align="center">
+  <img width="100%" src="./minato-assets/toolkit.svg" alt="Tools and Languages">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/html5.svg"><img src="./Minato-Skills/light/html5.svg" width="60" height="60" alt="HTML5"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/css3.svg"><img src="./Minato-Skills/light/css3.svg" width="60" height="60" alt="CSS3"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./Minato-Skills/dark/scss.svg"><img src="./Minato-Skills/light/scss.svg" width="60" height="60" alt="SCSS"></picture>
