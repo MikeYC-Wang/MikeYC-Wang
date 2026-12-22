@@ -91,17 +91,11 @@
   <a href="https://raw.githubusercontent.com/MikeYC-Wang/HardwareHUD/main/profile-hud-dark-animated.svg">▶ 夜の港 · Harbor Lights</a>
 </p>
 
-<details>
-<summary>港邊小物 · 像素日曆與 CompileBless</summary>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MikeYC-Wang/3DPixelCalendar/output/dist/calendar.svg" alt="我的像素日曆" width="250">
-  <br>
   <img src="https://cdn.jsdelivr.net/gh/MikeYC-Wang/CompileBless@main/compile_bless.svg?v=2" alt="CompileBless" width="420">
   <br>
   <a href="https://github.com/MikeYC-Wang/CompileBless/issues/new?title=CompileBless%3A%20%E5%8A%9F%E5%BE%B7%20%2B1&amp;body=%E6%84%9F%E8%AC%9D%E9%96%8B%E6%BA%90%EF%BC%8C%E9%A1%98%E6%88%91%20build%20%E5%B8%B8%E7%B6%A0%E3%80%82"><img src="https://img.shields.io/badge/點香積功德-B74732?style=for-the-badge" alt="點香積功德"></a>
 </p>
-</details>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./minato-assets/footer-night.png">
