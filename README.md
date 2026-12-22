@@ -18,6 +18,16 @@
 </div>
 <br clear="all">
 
+<a href="https://github.com/MikeYC-Wang/MinatoDays">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/MikeYC-Wang/MinatoDays/output/dist/calendar-night.png">
+    <img width="100%"
+      src="https://raw.githubusercontent.com/MikeYC-Wang/MinatoDays/output/dist/calendar-day.png"
+      alt="MinatoDays｜基隆港四季桌曆">
+  </picture>
+</a>
+
 <img width="100%" src="./minato-assets/works.svg" alt="Selected Works">
 
 <a href="https://mikeyc-wang.github.io/MyPortfolio/"><img width="49%" src="./minato-assets/minato.png" alt="Minato • 個人網站"></a>
